@@ -34,9 +34,8 @@ import { mainNav, secondaryNav } from '../data/site';
       </nav>
     </div>
 
-    <div class="ftr__logo" aria-hidden="true" set:html={logoFull} />
-
     <div class="ftr__bottom">
+      <a href="/" class="ftr__logo" aria-label="Realkapital – til forsiden" set:html={logoFull} />
       <div class="ftr__cw"><span set:html={cw} /><span>Affiliated partner</span></div>
       <span>© Realkapital 2026</span>
       <span>Miljøfyrtårn-sertifisert</span>
@@ -62,9 +61,10 @@ import { mainNav, secondaryNav } from '../data/site';
   .ftr__cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; font-size: 16px; }
   .ftr__cols li { padding: 4px 0; }
   .ftr__cols .static-link { color: rgba(255,255,255,.85); }
-  .ftr__logo { margin: clamp(72px, 9vw, 140px) 0 28px; color: var(--white); }
+  .ftr__bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; margin-top: clamp(72px, 8vw, 120px); padding-top: 28px; border-top: 1px solid var(--line); font-size: 14px; color: var(--blue-30); }
+  .ftr__logo { display: block; width: 168px; color: var(--white); margin-right: 16px; transition: opacity .3s ease; }
+  .ftr__logo:hover { opacity: .8; }
   .ftr__logo :global(svg) { width: 100%; height: auto; display: block; }
-  .ftr__bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 40px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 14px; color: var(--blue-30); }
   .ftr__cw { display: flex; align-items: center; gap: 14px; color: var(--white); }
   .ftr__cw :global(svg) { width: 104px; height: auto; display: block; }
   .ftr__cw span:last-child { color: var(--blue-30); }
@@ -73,6 +73,8 @@ import { mainNav, secondaryNav } from '../data/site';
     .ftr__top { grid-template-columns: 1fr; gap: 56px; }
     .ftr__cols { grid-template-columns: 1fr 1fr; }
     .ftr__top-btn { margin-left: 0; }
+    .ftr__bottom { display: grid; justify-items: start; gap: 18px; }
+    .ftr__logo { width: 150px; margin-bottom: 6px; }
   }
 </style>
 
