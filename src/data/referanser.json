@@ -1,0 +1,714 @@
+[
+ {
+  "title": "Drammen Helsepark",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": "Ledig areal",
+  "img": "dhp-presentasjon-mars-2025",
+  "city": ""
+ },
+ {
+  "title": "Nedre Vollgate 4, Oslo",
+  "cats": [
+   "Teknisk forvaltning",
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": "Ledig areal",
+  "img": "nedre-vollgate-4-02",
+  "city": "Oslo"
+ },
+ {
+  "title": "Osterhaus’ gate 27, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Ledig areal",
+  "img": "osterhaus-gate-27-1",
+  "city": "Oslo"
+ },
+ {
+  "title": "Henrik Ibsens gate 36, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Ledig areal",
+  "img": "higt36-fotograf-knut-neerland-31694",
+  "city": "Oslo"
+ },
+ {
+  "title": "St Olavs gate 21, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Utleid",
+  "img": "sog21-fasade-nv",
+  "city": "Oslo"
+ },
+ {
+  "title": "Bogstadveien 51, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Ledig areal",
+  "img": "b51-fasade",
+  "city": "Oslo"
+ },
+ {
+  "title": "Grønland Torg, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Ledig areal",
+  "img": "g-tfoto",
+  "city": "Oslo"
+ },
+ {
+  "title": "Harbitz Torg, Oslo",
+  "cats": [
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": null,
+  "img": "harbitz-torg",
+  "city": "Oslo"
+ },
+ {
+  "title": "Vitaminveien 1, Oslo",
+  "cats": [
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": null,
+  "img": "vitaminveien-1",
+  "city": "Oslo"
+ },
+ {
+  "title": "John Strandruds vei 16, Fornebu",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": "Utleid",
+  "img": "dji-0179",
+  "city": "Fornebu"
+ },
+ {
+  "title": "Slemdalsveien 1, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Utleid",
+  "img": "s1-kveld-fasade",
+  "city": "Oslo"
+ },
+ {
+  "title": "Hegdehaugsveien 35, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Utleid",
+  "img": "h35-forside",
+  "city": "Oslo"
+ },
+ {
+  "title": "LSV - Skårersletta, Lørenskog",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Utleid",
+  "img": "skarersletta-jysk",
+  "city": "Lørenskog"
+ },
+ {
+  "title": "Nedre Slottsgate 5, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Utleid",
+  "img": "nsg5",
+  "city": "Oslo"
+ },
+ {
+  "title": "Brennaveien 16, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Utleid",
+  "img": "realkapital-eiendom-brennaveien-16-hagan-10-web",
+  "city": "Oslo"
+ },
+ {
+  "title": "Oscars Gate 30, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": null,
+  "img": "bilde-oscars-gate-30-fasade",
+  "city": "Oslo"
+ },
+ {
+  "title": "Cort Adelers gate 33, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "ca33-melbye",
+  "city": "Oslo"
+ },
+ {
+  "title": "Kammerherreløkka 3 & 5, Porsgrunn",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "kammerherrelokka",
+  "city": "Porsgrunn"
+ },
+ {
+  "title": "Holtskogen 7, Tomter",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "cw-realkapital-holtskogen-7-eksterior-og-dronebilder-29",
+  "city": "Tomter"
+ },
+ {
+  "title": "Eidsvold Verk",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": "Utleid",
+  "img": "ahlsell",
+  "city": ""
+ },
+ {
+  "title": "Posthuset, Oslo",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "biskop-gunnerusgate-14-01-ver2",
+  "city": "Oslo"
+ },
+ {
+  "title": "Strandveien 20, Oslo",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "strandveien-20-sky",
+  "city": "Oslo"
+ },
+ {
+  "title": "Parallell, Oslo",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "parallell",
+  "city": "Oslo"
+ },
+ {
+  "title": "Kristian Augusts gate 23, Oslo",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "kristian-augustsgate-23",
+  "city": "Oslo"
+ },
+ {
+  "title": "Kakkelovnskroken 3, Oslo",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "kakkelovnskroken3-01",
+  "city": "Oslo"
+ },
+ {
+  "title": "Akersgata 73",
+  "cats": [
+   "Utleie"
+  ],
+  "status": null,
+  "img": "akersgata73",
+  "city": ""
+ },
+ {
+  "title": "Hasberg vei 36, Kongsberg",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "krona01",
+  "city": "Kongsberg"
+ },
+ {
+  "title": "Fred Olsens gate 11, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "fred-olsensgate11",
+  "city": "Oslo"
+ },
+ {
+  "title": "5 bygårder i Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "brickstone",
+  "city": ""
+ },
+ {
+  "title": "Evjebekkveien 1, Rolvsøy",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "evjebekkveien1",
+  "city": "Rolvsøy"
+ },
+ {
+  "title": "Langesundveien 14, Stathelle",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "bunes-fryselager01",
+  "city": "Stathelle"
+ },
+ {
+  "title": "Lakkegata 43, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "sundtkvartalet",
+  "city": "Oslo"
+ },
+ {
+  "title": "Sommerogata 13–15, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "sommerogata-13-15",
+  "city": "Oslo"
+ },
+ {
+  "title": "Vestfjorgaten 4, Sandvika",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "vestfjordgaten-4",
+  "city": "Sandvika"
+ },
+ {
+  "title": "Arbins gate 2, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "arbinsgate-2",
+  "city": "Oslo"
+ },
+ {
+  "title": "Laberget 24, Stavanger",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "kanalpiren",
+  "city": "Stavanger"
+ },
+ {
+  "title": "Karoline Kristiansens vei 1, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "fyrstikktorget",
+  "city": "Oslo"
+ },
+ {
+  "title": "Sinsenveien 11, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "sinsenveien-11",
+  "city": "Oslo"
+ },
+ {
+  "title": "Fjellboveien 6, 8, 10 og 9, Frogner",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "fjellboveien",
+  "city": "Frogner"
+ },
+ {
+  "title": "Storgata 37, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "hch-storgata-37",
+  "city": "Oslo"
+ },
+ {
+  "title": "Karl Johans gate 45, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "kj45-sushi",
+  "city": "Oslo"
+ },
+ {
+  "title": "Grenseveien 50, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "hasletorg",
+  "city": "Oslo"
+ },
+ {
+  "title": "Ensjøveien 21, Oslo",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": null,
+  "img": "ensjo-torg",
+  "city": "Oslo"
+ },
+ {
+  "title": "Kolomoen 916, 918 og 920, Tangen",
+  "cats": [
+   "Transaksjoner"
+  ],
+  "status": "Solgt",
+  "img": "kolomoen",
+  "city": "Tangen"
+ },
+ {
+  "title": "Akersgata 51",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Solgt",
+  "img": "akersgata-51",
+  "city": ""
+ },
+ {
+  "title": "Tordenskioldsgate 6, Oslo",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": null,
+  "img": "tordeskioldsgate-6-hjorne",
+  "city": "Oslo"
+ },
+ {
+  "title": "Wergelandsveien 15, Oslo",
+  "cats": [
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": "Utleid",
+  "img": "wergelandsveien-15-wikipedia",
+  "city": "Oslo"
+ },
+ {
+  "title": "Deichman",
+  "cats": [
+   "Utleie"
+  ],
+  "status": null,
+  "img": "deichman",
+  "city": ""
+ },
+ {
+  "title": "Dronning Eufemias gate 6 A",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "dronning-eufemiasgate-6",
+  "city": ""
+ },
+ {
+  "title": "Christian Kroghs gate 16",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "christian-kroghsgate-16",
+  "city": ""
+ },
+ {
+  "title": "Nydalsveien 28",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Solgt",
+  "img": "nydalsveien-28",
+  "city": ""
+ },
+ {
+  "title": "Mølla Storsenter",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Solgt",
+  "img": "molla-inngang",
+  "city": ""
+ },
+ {
+  "title": "Flisa Stormarked",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Ledig areal",
+  "img": "flisa-drone-8",
+  "city": ""
+ },
+ {
+  "title": "Gruetorget",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": "Utleid",
+  "img": "3-fasade-4",
+  "city": ""
+ },
+ {
+  "title": "Wilses vei 3",
+  "cats": [
+   "Eiendomsinvesteringer"
+  ],
+  "status": null,
+  "img": "spydeberg-wilsesvei-3",
+  "city": ""
+ },
+ {
+  "title": "Akersgata 55, Oslo",
+  "cats": [
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": null,
+  "img": "akersgata-55-002",
+  "city": "Oslo"
+ },
+ {
+  "title": "Dokkveien 1, Oslo",
+  "cats": [
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": null,
+  "img": "dokkveien-1-007",
+  "city": "Oslo"
+ },
+ {
+  "title": "Flisa Stormarked, Flisa",
+  "cats": [
+   "Teknisk forvaltning"
+  ],
+  "status": null,
+  "img": "flisa-stormarked-2-fasade",
+  "city": "Flisa"
+ },
+ {
+  "title": "Hestesportens Hus, Oslo",
+  "cats": [
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": null,
+  "img": "hestesportens-hus",
+  "city": "Oslo"
+ },
+ {
+  "title": "Gamle Forusveien 50, Stavanger",
+  "cats": [
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": null,
+  "img": "nortura-1",
+  "city": "Stavanger"
+ },
+ {
+  "title": "Ullernchaussen 64-66, Oslo",
+  "cats": [
+   "Eiendomsutvikling og rådgivning"
+  ],
+  "status": null,
+  "img": "ullernchaussen-64-002",
+  "city": "Oslo"
+ },
+ {
+  "title": "Osterhaus' gate 27, Oslo",
+  "cats": [
+   "Teknisk forvaltning"
+  ],
+  "status": "Utleid",
+  "img": "osterhaus-gate-27-1",
+  "city": "Oslo"
+ },
+ {
+  "title": "Prada, Oslo",
+  "cats": [
+   "Utleie"
+  ],
+  "status": null,
+  "img": "prada-fasade-2",
+  "city": "Oslo"
+ },
+ {
+  "title": "John Henric",
+  "cats": [
+   "Utleie"
+  ],
+  "status": null,
+  "img": "jh",
+  "city": ""
+ },
+ {
+  "title": "Myrqvist",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "54514134188-7ae2d0f66f-o",
+  "city": ""
+ },
+ {
+  "title": "Soft Goat",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "softgoat-inne",
+  "city": ""
+ },
+ {
+  "title": "Oscar Jacobson",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "oscar-jacobson-fasade",
+  "city": ""
+ },
+ {
+  "title": "Amundsen Sport",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "amundsen-sport",
+  "city": ""
+ },
+ {
+  "title": "Naturkompaniet",
+  "cats": [
+   "Utleie"
+  ],
+  "status": "Utleid",
+  "img": "naturkompaniet-fasade",
+  "city": ""
+ },
+ {
+  "title": "Subdued",
+  "cats": [
+   "Utleie"
+  ],
+  "status": null,
+  "img": "subdued-fasade",
+  "city": ""
+ },
+ {
+  "title": "PWC",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "shp2-p",
+  "city": ""
+ },
+ {
+  "title": "Visma",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "s6-v",
+  "city": ""
+ },
+ {
+  "title": "Multiconsult",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "v1-m",
+  "city": ""
+ },
+ {
+  "title": "Yara",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "d131-y",
+  "city": ""
+ },
+ {
+  "title": "Deloitte",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "deg-14-deloitte",
+  "city": ""
+ },
+ {
+  "title": "Sykehuspartner",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "h1-s",
+  "city": ""
+ },
+ {
+  "title": "Schjødt",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "tg12-s2",
+  "city": ""
+ },
+ {
+  "title": "Kreftforeningen",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "kg6-k",
+  "city": ""
+ },
+ {
+  "title": "Höegh Autoliners og Höegh EVI",
+  "cats": [
+   "Leietakerrådgivning"
+  ],
+  "status": null,
+  "img": "d134-ha",
+  "city": ""
+ }
+]

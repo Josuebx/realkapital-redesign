@@ -1,0 +1,40 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+interface Props { title: string; description?: string; current?: string }
+const { title, description = 'I næringseiendom henger alt sammen med alt. Realkapital dekker hele verdikjeden.', current = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="no">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/RecifeDisplayWeb-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#1a2565" />
+  </head>
+  <body>
+    <a href="#main" class="skip">Hopp til innhold</a>
+    <Header current={current} />
+    <main id="main">
+      <slot />
+    </main>
+    <Footer />
+    <script>
+      // Reveal-on-scroll for .rv, .rv-img and split lines
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      document.querySelectorAll('.rv, .rv-img, [data-split]').forEach((el) => io.observe(el));
+    </script>
+    <style is:global>
+      .skip { position: fixed; left: 16px; top: -60px; z-index: 100; background: var(--blue-70); color: #fff; padding: 10px 16px; transition: top .3s; }
+      .skip:focus { top: 16px; }
+    </style>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<svg fill="currentColor" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 172">
+    <defs>
+        <clipPath id="rect-1-clip">
+            <rect x="52" y="0" width="120" height="120" />
+        </clipPath>
+        <clipPath id="rect-2-clip">
+            <rect x="0" y="103" width="69" height="69" />
+        </clipPath>
+        <clipPath id="path-clip">
+            <rect x="52.5" y="102.5" width="119.5" height="69.5" />
+        </clipPath>
+    </defs>
+    <g clip-path="url(#rect-1-clip)" class="logo-rect-1-container">
+        <rect class="logo-rect-1" x="52" width="120" height="120" />
+    </g>
+    <g clip-path="url(#rect-2-clip)" class="logo-rect-2-container">
+        <rect class="logo-rect-2" y="103" width="69" height="69" />
+    </g>
+    <g clip-path="url(#path-clip)" class="logo-path-container">
+        <path class="logo-path" d="M52.5 103.035L122.5 102.5L172 166.003V172.003L103.608 172.003L52.5 103.035Z" />
+    </g>
+</svg>
