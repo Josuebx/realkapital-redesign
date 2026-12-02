@@ -30,7 +30,17 @@ const { title, description = 'I næringseiendom henger alt sammen med alt. Realk
       const io = new IntersectionObserver((entries) => {
         entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
       }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-      document.querySelectorAll('.rv, .rv-img, [data-split]').forEach((el) => io.observe(el));
+      document.querySelectorAll('.rv, [data-split]').forEach((el) => io.observe(el));
+      // Clipped images can't be observed directly (fully clipped = never "visible"),
+      // so watch their parent and reveal the image when the parent enters view.
+      const io2 = new IntersectionObserver((entries) => {
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          e.target.querySelectorAll(':scope > .rv-img').forEach((im) => im.classList.add('in'));
+          io2.unobserve(e.target);
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+      new Set(Array.from(document.querySelectorAll('.rv-img')).map((im) => im.parentElement)).forEach((p) => p && io2.observe(p));
     </script>
     <style is:global>
       .skip { position: fixed; left: 16px; top: -60px; z-index: 100; background: var(--blue-70); color: #fff; padding: 10px 16px; transition: top .3s; }
